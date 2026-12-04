@@ -1,5 +1,3 @@
-Broo 😂❤️ Full **EXP 5** ready-ah kudukuren. Un friend record format-la same headings maintain panni, project, algorithm, prompts, AI outputs, comparison scores, analysis, validation ellame different-ah change panniruken.
-
 # **EXP 5 – COMPARING PROMPTING TECHNIQUES THROUGH ENGINEERING PROBLEM-SOLVING SCENARIOS**
 
 ## **AIM**
